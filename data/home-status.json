@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:51:15.802Z",
+  "updatedAt": "2026-12-11T10:19:57.244Z",
   "league": {
     "name": "Runes of Aldur",
     "displayName": "Release 1.0",
@@ -9,8 +9,8 @@
   },
   "stashSale": {
     "mode": "auto",
-    "nextStartAt": "2026-12-18T00:00:01.000Z",
-    "nextEndAt": null,
+    "nextStartAt": null,
+    "nextEndAt": "2026-12-15T00:00:00.000Z",
     "source": "poe2db.tw"
   }
 }
